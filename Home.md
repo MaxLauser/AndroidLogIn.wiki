@@ -8,9 +8,3 @@ simple android app that let you log in to an existed account or register new one
 * however you can use JSON file as a datbase, `UsersDataBase_JSON` class is already set up to handle the same work of the SQLite class
 
 ## **ScreenShots**
-
-![](http://imgur.com/TVUO7w1)
-
-![](http://imgur.com/rhQAjEK)
-
-![](http://imgur.com/rhQAjEK)

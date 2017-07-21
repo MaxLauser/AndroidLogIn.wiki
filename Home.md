@@ -1,6 +1,6 @@
 # AndroidLogIn
 
-simple android app that let you log in to an existed account or register new one
+simple android app that let you log in to an existed account or register new one using local SQLite database
 
 ## **Structure**
 
